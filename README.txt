@@ -1,4 +1,4 @@
-Hello, this is my first Git project!
+Hello, this is my first LLM project!
 
 I love learning Git!
 
